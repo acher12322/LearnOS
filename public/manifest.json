@@ -1,0 +1,62 @@
+{
+  "id": "/",
+  "name": "LearnOS",
+  "short_name": "LearnOS",
+  "description": "以长期目标为导向、避开课表智能排期、连接个人 Agent 的双端学习监督应用",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "display_override": ["fullscreen", "standalone"],
+  "orientation": "portrait",
+  "prefer_related_applications": false,
+  "categories": ["education", "productivity"],
+  "background_color": "#f2f6fb",
+  "theme_color": "#f2f6fb",
+  "lang": "zh-CN",
+  "shortcuts": [
+    {
+      "name": "今日任务",
+      "short_name": "今日",
+      "url": "/",
+      "icons": [{ "src": "/icon-192.png", "sizes": "192x192", "type": "image/png" }]
+    },
+    {
+      "name": "番茄专注",
+      "short_name": "专注",
+      "url": "/mobile",
+      "icons": [{ "src": "/icon-192.png", "sizes": "192x192", "type": "image/png" }]
+    },
+    {
+      "name": "规划日历",
+      "short_name": "日历",
+      "url": "/goals",
+      "icons": [{ "src": "/icon-192.png", "sizes": "192x192", "type": "image/png" }]
+    }
+  ],
+  "icons": [
+    {
+      "src": "/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "maskable"
+    },
+    {
+      "src": "/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "versionCode": 5,
+  "versionName": "1.2.1",
+  "apkUrl": "/downloads/LearnOS-v1.2.1.apk",
+  "latestUrl": "/downloads/LearnOS.apk",
+  "sizeLabel": "124.8 KB",
+  "releaseDate": "2026-12-21",
+  "notes": [
+    "在日历和个人页暂停或继续专注时，同步更新悬浮窗、通知和屏幕常亮状态。",
+    "手机横放时保留全屏专注，退出后再切换首页布局。",
+    "紧急解除只影响本轮专注。权限不足时显示待授权，锁屏公开通知隐藏任务名。"
+  ]
+}

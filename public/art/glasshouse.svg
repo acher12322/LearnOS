@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 405">
+<defs>
+<linearGradient id="lg-base" x1="0" x2="1" y1="0" y2=".12"><stop stop-color="#121920"/><stop offset=".09" stop-color="#485061"/><stop offset=".18" stop-color="#151a23"/><stop offset=".5" stop-color="#303844"/><stop offset=".75" stop-color="#10151b"/><stop offset=".92" stop-color="#424a59"/><stop offset="1" stop-color="#0a1016"/></linearGradient>
+<radialGradient id="lg-glass" cx=".51" cy=".57" r=".62"><stop stop-color="#111d2c"/><stop offset=".59" stop-color="#142432"/><stop offset=".83" stop-color="#213b4c"/><stop offset=".925" stop-color="#578897"/><stop offset=".963" stop-color="#95bcca"/><stop offset="1" stop-color="#416075"/></radialGradient>
+
+<linearGradient id="lg-haze" x1="0" y1="0" x2=".75" y2="1"><stop stop-color="#fff" stop-opacity=".76"/><stop offset=".46" stop-color="#c3ebff" stop-opacity=".17"/><stop offset="1" stop-color="#a3cdff" stop-opacity="0"/></linearGradient>
+<radialGradient id="lg-warm"><stop stop-color="#fff1a7"/><stop offset=".18" stop-color="#ffdf68" stop-opacity=".65"/><stop offset="1" stop-color="#ffc641" stop-opacity="0"/></radialGradient>
+<linearGradient id="lg-bed" x2="0" y2="1"><stop stop-color="#48735b"/><stop offset="1" stop-color="#142827"/></linearGradient>
+<path id="lg-bell" d="M26 335V170a154 154 0 1 1 308 0v165C331 373 28 373 26 335Z"/>
+<clipPath id="lg-shell"><use href="#lg-bell"/></clipPath>
+<g id="lg-leaf"><path d="M0 0Q-9-29 3-58" stroke="#7ca47e" stroke-width="2" fill="none"/><path d="M-2-12Q-20-9-23-30Q-8-29-2-12M-4-26Q-20-32-16-50Q-2-44-4-26M0-40Q-11-54 4-71Q14-56 0-40" fill="#5ca27d"/><path d="M-1-9Q1-31 18-32Q16-16-1-9M-2-31Q2-48 15-50Q13-34-2-31" fill="#88c797"/></g>
+<g id="lg-lamp"><circle r="10" fill="url(#lg-warm)"/><circle r="1.7" fill="#fff1b0"/></g>
+</defs>
+<ellipse cx="180" cy="373" rx="166" ry="24" fill="#050b13" opacity=".5"/>
+<path d="M19 338C18 383 342 383 341 338V358C339 400 20 400 19 358Z" fill="url(#lg-base)" stroke="#495264" stroke-width="1.1"/>
+<ellipse cx="180" cy="339" rx="161" ry="32" fill="#18232d" stroke="#697e86" stroke-width="2"/>
+<path d="M23 351C35 390 325 390 337 351" stroke="#7f93a7" stroke-opacity=".48" fill="none"/>
+<use href="#lg-bell" fill="url(#lg-glass)" stroke="#9ac2d3" stroke-opacity=".75" stroke-width="1.3"/>
+<g clip-path="url(#lg-shell)">
+<circle cx="180" cy="170" r="134" fill="#0f1d2c" stroke="#95eaf3" stroke-opacity=".62" stroke-width="1"/>
+<ellipse cx="180" cy="331" rx="157" ry="29" fill="url(#lg-bed)"/>
+<use href="#lg-leaf" transform="translate(63 324) rotate(-16) scale(1.04)"/>
+<use href="#lg-leaf" transform="translate(100 330) rotate(-10) scale(.6)"/>
+<use href="#lg-leaf" transform="translate(298 321) rotate(16) scale(-1 1.15)"/>
+<use href="#lg-leaf" transform="translate(269 330) rotate(-9) scale(-.6 .68)"/>
+<path d="M24 320L39 310 51 314 58 304 73 314 88 320 126 315 159 319 180 313 245 319 264 313 277 315 320 304 342 311V332Q191 365 24 335Z" fill="#426d51"/>
+<path d="M27 325Q57 335 73 326T109 327T144 325T196 325T243 326T330 319V362H25Z" fill="#284337"/>
+<g fill="#87b880"><path d="M96 331h9v3h-9zm12 3h4v3h-4zm36 6h5v3h-5zm74-1h7v3h-7zm23-7h5v3h-5zm12 3h7v3h-7z"/></g>
+<use href="#lg-lamp" x="86" y="288"/><use href="#lg-lamp" x="253" y="287"/><use href="#lg-lamp" x="121" y="314"/><use href="#lg-lamp" x="185" y="330"/>
+<path fill="url(#lg-haze)" d="M31 193C23 96 84 12 188 22Q93 31 63 176Q42 204 31 193Z"/>
+<path d="M37 211Q23 71 130 36M323 153V321" stroke="#b8f5ff" stroke-opacity=".3" stroke-width="2" fill="none"/>
+<path d="M313 91Q338 124 329 333L312 348Z" fill="#c8fcff" opacity=".09"/>
+</g>
+</svg>

@@ -1,0 +1,1083 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* ==================== Base Design Tokens & Default (Obsidian Titanium · 黑曜棱镜) ==================== */
+
+:root,
+html[data-palette="obsidian"] {
+  --background: 220 26% 94.4%;
+  --foreground: 224 42% 11.5%;
+  --card: 0 0% 100%;
+  --card-foreground: 224 42% 11.5%;
+  --primary: 223 72% 48%;
+  --primary-foreground: 0 0% 100%;
+  --secondary: 220 22% 90.4%;
+  --secondary-foreground: 224 28% 23%;
+  --muted: 220 20% 92.2%;
+  --muted-foreground: 220 15% 42%;
+  --accent: 222 76% 94.2%;
+  --accent-foreground: 224 68% 38%;
+  --destructive: 0 68% 50%;
+  --destructive-foreground: 0 0% 100%;
+  --border: 220 20% 85.8%;
+
+  --grad-from: #2659d9;
+  --grad-to: #5b5fe6;
+  --pomo-start: #2563eb;
+  --pomo-end: #6d6cf2;
+  --aura-a: rgba(56, 114, 240, 0.14);
+  --aura-b: rgba(116, 108, 240, 0.11);
+  --aura-c: rgba(56, 189, 248, 0.06);
+  --specular-glow: rgba(59, 130, 246, 0.085);
+  --prism-conic: conic-gradient(from 140deg, #3b82f6, #818cf8 110deg, #38bdf8 220deg, #6366f1 310deg, #3b82f6);
+
+  --ease-apple: cubic-bezier(0.22, 1, 0.36, 1);
+  --ease-spring: cubic-bezier(0.34, 1.56, 0.64, 1);
+  --ease-liquid: cubic-bezier(0.32, 1.28, 0.56, 1);
+}
+
+html.dark,
+html.dark[data-palette="obsidian"] {
+  --background: 230 22% 5.4%;
+  --foreground: 220 24% 95%;
+  --card: 228 18% 9.8%;
+  --card-foreground: 220 24% 95%;
+  --primary: 213 90% 68%;
+  --primary-foreground: 226 42% 8%;
+  --secondary: 228 16% 14.8%;
+  --secondary-foreground: 220 18% 88%;
+  --muted: 228 16% 12.6%;
+  --muted-foreground: 222 12% 60%;
+  --accent: 220 42% 17.5%;
+  --accent-foreground: 212 92% 77%;
+  --destructive: 0 68% 58%;
+  --destructive-foreground: 0 0% 100%;
+  --border: 224 20% 18.8%;
+
+  --grad-from: #63c5fb;
+  --grad-to: #7c8cf8;
+  --pomo-start: #5eead4;
+  --pomo-end: #818cf8;
+  --aura-a: rgba(56, 189, 248, 0.16);
+  --aura-b: rgba(129, 140, 248, 0.15);
+  --aura-c: rgba(94, 234, 212, 0.07);
+  --specular-glow: rgba(114, 178, 255, 0.13);
+}
+
+/* ==================== Palette: Claude Warm Terracotta (暖陶黑曜) ==================== */
+html[data-palette="claude"] {
+  --background: 39 32% 93.8%;
+  --foreground: 26 24% 11.5%;
+  --card: 40 48% 99.6%;
+  --card-foreground: 26 24% 11.5%;
+  --primary: 15 56% 46%;
+  --primary-foreground: 0 0% 100%;
+  --secondary: 37 25% 89.4%;
+  --secondary-foreground: 28 20% 23%;
+  --muted: 37 22% 91.4%;
+  --muted-foreground: 28 13% 40%;
+  --accent: 19 66% 92.6%;
+  --accent-foreground: 15 58% 36%;
+  --border: 34 21% 84.5%;
+
+  --grad-from: #b95535;
+  --grad-to: #de8a5f;
+  --pomo-start: #c45a38;
+  --pomo-end: #e4956a;
+  --aura-a: rgba(196, 90, 56, 0.14);
+  --aura-b: rgba(232, 168, 102, 0.13);
+  --aura-c: rgba(180, 105, 62, 0.06);
+  --specular-glow: rgba(217, 119, 87, 0.095);
+}
+
+html.dark[data-palette="claude"] {
+  --background: 30 12% 6.2%;
+  --foreground: 38 26% 93.5%;
+  --card: 30 11% 10.4%;
+  --card-foreground: 38 26% 93.5%;
+  --primary: 16 68% 63%;
+  --primary-foreground: 26 28% 8%;
+  --secondary: 30 10% 15.2%;
+  --secondary-foreground: 38 18% 87%;
+  --muted: 30 10% 13.0%;
+  --muted-foreground: 36 10% 61%;
+  --accent: 17 34% 18.2%;
+  --accent-foreground: 18 76% 76%;
+  --border: 32 13% 19.2%;
+
+  --grad-from: #e68c69;
+  --grad-to: #f2bc79;
+  --pomo-start: #e07a5f;
+  --pomo-end: #f2b880;
+  --aura-a: rgba(224, 122, 95, 0.17);
+  --aura-b: rgba(242, 184, 128, 0.12);
+  --aura-c: rgba(209, 104, 62, 0.06);
+  --specular-glow: rgba(240, 163, 126, 0.13);
+}
+
+/* ==================== Palette: Sakura Silk Quartz (樱花粉雾) ==================== */
+html[data-palette="sakura"] {
+  --background: 342 36% 94.6%;
+  --foreground: 336 28% 13%;
+  --card: 345 45% 99.8%;
+  --card-foreground: 336 28% 13%;
+  --primary: 338 58% 49%;
+  --primary-foreground: 0 0% 100%;
+  --secondary: 340 28% 90.4%;
+  --secondary-foreground: 336 22% 24%;
+  --muted: 340 26% 92.2%;
+  --muted-foreground: 336 13% 43%;
+  --accent: 340 66% 93.5%;
+  --accent-foreground: 338 60% 38%;
+  --border: 340 24% 86.2%;
+
+  --grad-from: #c84b78;
+  --grad-to: #e47d9e;
+  --pomo-start: #c84b78;
+  --pomo-end: #ec93b4;
+  --aura-a: rgba(216, 108, 148, 0.16);
+  --aura-b: rgba(242, 162, 186, 0.14);
+  --aura-c: rgba(196, 152, 232, 0.08);
+  --specular-glow: rgba(216, 108, 148, 0.095);
+}
+
+html.dark[data-palette="sakura"] {
+  --background: 334 24% 5.8%;
+  --foreground: 340 26% 95.5%;
+  --card: 334 20% 10.2%;
+  --card-foreground: 340 26% 95.5%;
+  --primary: 338 82% 72%;
+  --primary-foreground: 334 36% 8%;
+  --secondary: 334 17% 15.2%;
+  --secondary-foreground: 340 20% 89%;
+  --muted: 334 17% 13.0%;
+  --muted-foreground: 336 13% 62%;
+  --accent: 336 36% 18.2%;
+  --accent-foreground: 338 86% 80%;
+  --border: 334 20% 19.2%;
+
+  --grad-from: #f27eb0;
+  --grad-to: #f9a8c9;
+  --pomo-start: #f472b6;
+  --pomo-end: #fda4af;
+  --aura-a: rgba(244, 114, 182, 0.18);
+  --aura-b: rgba(196, 148, 245, 0.13);
+  --aura-c: rgba(253, 164, 175, 0.07);
+  --specular-glow: rgba(244, 114, 182, 0.14);
+}
+
+/* ==================== Palette: Iris Wisteria (鸢尾星紫) ==================== */
+html[data-palette="iris"] {
+  --background: 254 32% 94.6%;
+  --foreground: 256 32% 13%;
+  --card: 258 42% 99.8%;
+  --card-foreground: 256 32% 13%;
+  --primary: 254 62% 53%;
+  --primary-foreground: 0 0% 100%;
+  --secondary: 254 26% 90.4%;
+  --secondary-foreground: 256 22% 24%;
+  --muted: 254 24% 92.2%;
+  --muted-foreground: 254 14% 43%;
+  --accent: 254 68% 93.8%;
+  --accent-foreground: 254 60% 42%;
+  --border: 254 22% 86.2%;
+
+  --grad-from: #6550d6;
+  --grad-to: #9c7ef5;
+  --pomo-start: #6d5ce7;
+  --pomo-end: #a88bfa;
+  --aura-a: rgba(114, 94, 232, 0.16);
+  --aura-b: rgba(182, 136, 248, 0.13);
+  --aura-c: rgba(96, 165, 250, 0.07);
+  --specular-glow: rgba(124, 102, 238, 0.095);
+}
+
+html.dark[data-palette="iris"] {
+  --background: 256 26% 5.8%;
+  --foreground: 256 24% 95.5%;
+  --card: 256 22% 10.2%;
+  --card-foreground: 256 24% 95.5%;
+  --primary: 252 88% 75%;
+  --primary-foreground: 256 38% 8%;
+  --secondary: 256 18% 15.2%;
+  --secondary-foreground: 256 18% 89%;
+  --muted: 256 18% 13.0%;
+  --muted-foreground: 256 13% 62%;
+  --accent: 256 36% 18.5%;
+  --accent-foreground: 252 90% 82%;
+  --border: 256 21% 19.4%;
+
+  --grad-from: #9b87f5;
+  --grad-to: #d094fa;
+  --pomo-start: #818cf8;
+  --pomo-end: #c084fc;
+  --aura-a: rgba(155, 135, 245, 0.19);
+  --aura-b: rgba(208, 148, 250, 0.13);
+  --aura-c: rgba(96, 165, 250, 0.07);
+  --specular-glow: rgba(167, 139, 250, 0.14);
+}
+
+/* ==================== Palette: Jade Celadon (松石青玉) ==================== */
+html[data-palette="jade"] {
+  --background: 164 22% 94.2%;
+  --foreground: 192 32% 12%;
+  --card: 165 28% 99.8%;
+  --card-foreground: 192 32% 12%;
+  --primary: 170 60% 29%;
+  --primary-foreground: 0 0% 100%;
+  --secondary: 165 18% 89.8%;
+  --secondary-foreground: 192 22% 23%;
+  --muted: 165 16% 91.8%;
+  --muted-foreground: 192 12% 42%;
+  --accent: 168 48% 92.6%;
+  --accent-foreground: 171 62% 24%;
+  --border: 166 17% 85.4%;
+
+  --grad-from: #147d73;
+  --grad-to: #34a889;
+  --pomo-start: #147d73;
+  --pomo-end: #3eb489;
+  --aura-a: rgba(26, 148, 136, 0.14);
+  --aura-b: rgba(62, 180, 137, 0.12);
+  --aura-c: rgba(56, 189, 248, 0.06);
+  --specular-glow: rgba(20, 125, 115, 0.09);
+}
+
+html.dark[data-palette="jade"] {
+  --background: 186 28% 5.6%;
+  --foreground: 170 22% 95.5%;
+  --card: 186 22% 10.0%;
+  --card-foreground: 170 22% 95.5%;
+  --primary: 168 68% 54%;
+  --primary-foreground: 188 36% 7%;
+  --secondary: 186 18% 15.0%;
+  --secondary-foreground: 170 18% 90%;
+  --muted: 186 18% 12.8%;
+  --muted-foreground: 186 13% 61%;
+  --accent: 171 36% 16.8%;
+  --accent-foreground: 168 72% 75%;
+  --border: 186 18% 19.0%;
+
+  --grad-from: #2dd4bf;
+  --grad-to: #5eead4;
+  --pomo-start: #2dd4bf;
+  --pomo-end: #6ee7b7;
+  --aura-a: rgba(45, 212, 191, 0.16);
+  --aura-b: rgba(110, 231, 183, 0.11);
+  --aura-c: rgba(56, 189, 248, 0.06);
+  --specular-glow: rgba(45, 212, 191, 0.13);
+}
+
+/* ==================== Palette: Amber Travertine (琥珀流金) ==================== */
+html[data-palette="amber"] {
+  --background: 39 36% 94.0%;
+  --foreground: 30 34% 12%;
+  --card: 42 48% 99.6%;
+  --card-foreground: 30 34% 12%;
+  --primary: 29 74% 41%;
+  --primary-foreground: 0 0% 100%;
+  --secondary: 39 28% 89.4%;
+  --secondary-foreground: 30 22% 23%;
+  --muted: 39 25% 91.5%;
+  --muted-foreground: 32 14% 41%;
+  --accent: 41 72% 91.8%;
+  --accent-foreground: 28 74% 32%;
+  --border: 38 24% 84.8%;
+
+  --grad-from: #b96d1b;
+  --grad-to: #e2a43c;
+  --pomo-start: #c2741e;
+  --pomo-end: #e5a93c;
+  --aura-a: rgba(214, 142, 42, 0.15);
+  --aura-b: rgba(238, 186, 84, 0.13);
+  --aura-c: rgba(196, 108, 42, 0.06);
+  --specular-glow: rgba(214, 142, 42, 0.095);
+}
+
+html.dark[data-palette="amber"] {
+  --background: 34 22% 5.6%;
+  --foreground: 40 26% 94.5%;
+  --card: 34 18% 10.0%;
+  --card-foreground: 40 26% 94.5%;
+  --primary: 39 84% 64%;
+  --primary-foreground: 34 36% 7%;
+  --secondary: 34 15% 15.0%;
+  --secondary-foreground: 40 20% 88%;
+  --muted: 34 15% 12.8%;
+  --muted-foreground: 36 12% 60%;
+  --accent: 36 36% 17.5%;
+  --accent-foreground: 41 90% 76%;
+  --border: 34 17% 19.0%;
+
+  --grad-from: #edb045;
+  --grad-to: #f9d77e;
+  --pomo-start: #f59e0b;
+  --pomo-end: #fcd34d;
+  --aura-a: rgba(245, 158, 11, 0.17);
+  --aura-b: rgba(252, 211, 77, 0.11);
+  --aura-c: rgba(217, 119, 6, 0.06);
+  --specular-glow: rgba(251, 191, 36, 0.13);
+}
+
+/* ==================== Palette: Nordic Fjord Aurora (极光青岚) ==================== */
+html[data-palette="aurora"] {
+  --background: 198 34% 94.4%;
+  --foreground: 206 42% 11.5%;
+  --card: 200 45% 99.8%;
+  --card-foreground: 206 42% 11.5%;
+  --primary: 198 76% 37%;
+  --primary-foreground: 0 0% 100%;
+  --secondary: 198 26% 90.0%;
+  --secondary-foreground: 206 28% 23%;
+  --muted: 198 24% 92.0%;
+  --muted-foreground: 204 16% 42%;
+  --accent: 195 66% 92.8%;
+  --accent-foreground: 198 76% 30%;
+  --border: 198 22% 85.4%;
+
+  --grad-from: #0e7c9e;
+  --grad-to: #27a8a3;
+  --pomo-start: #0e7c9e;
+  --pomo-end: #2bb3a3;
+  --aura-a: rgba(20, 148, 184, 0.15);
+  --aura-b: rgba(43, 179, 163, 0.13);
+  --aura-c: rgba(56, 189, 248, 0.07);
+  --specular-glow: rgba(20, 148, 184, 0.095);
+}
+
+html.dark[data-palette="aurora"] {
+  --background: 206 34% 5.4%;
+  --foreground: 196 28% 95%;
+  --card: 206 28% 9.8%;
+  --card-foreground: 196 28% 95%;
+  --primary: 193 88% 63%;
+  --primary-foreground: 206 46% 7%;
+  --secondary: 206 22% 14.8%;
+  --secondary-foreground: 196 22% 89%;
+  --muted: 206 22% 12.6%;
+  --muted-foreground: 200 14% 60%;
+  --accent: 198 42% 17.5%;
+  --accent-foreground: 192 90% 76%;
+  --border: 204 24% 18.8%;
+
+  --grad-from: #38bdf8;
+  --grad-to: #34d399;
+  --pomo-start: #22d3ee;
+  --pomo-end: #34d399;
+  --aura-a: rgba(34, 211, 238, 0.18);
+  --aura-b: rgba(52, 211, 153, 0.14);
+  --aura-c: rgba(56, 189, 248, 0.08);
+  --specular-glow: rgba(56, 189, 248, 0.14);
+}
+
+/* ==================== Palette: Velvet Rose Champagne (暮光微醺) ==================== */
+html[data-palette="rose"] {
+  --background: 350 30% 94.4%;
+  --foreground: 346 30% 12.5%;
+  --card: 352 44% 99.8%;
+  --card-foreground: 346 30% 12.5%;
+  --primary: 346 62% 45%;
+  --primary-foreground: 0 0% 100%;
+  --secondary: 348 25% 90.0%;
+  --secondary-foreground: 346 22% 24%;
+  --muted: 348 22% 92.0%;
+  --muted-foreground: 346 13% 43%;
+  --accent: 348 64% 93.2%;
+  --accent-foreground: 346 64% 35%;
+  --border: 348 22% 85.8%;
+
+  --grad-from: #b83b5e;
+  --grad-to: #dc8665;
+  --pomo-start: #b83b5e;
+  --pomo-end: #e08e6d;
+  --aura-a: rgba(196, 68, 102, 0.15);
+  --aura-b: rgba(232, 152, 114, 0.13);
+  --aura-c: rgba(212, 128, 178, 0.07);
+  --specular-glow: rgba(196, 68, 102, 0.095);
+}
+
+html.dark[data-palette="rose"] {
+  --background: 346 28% 5.6%;
+  --foreground: 348 24% 95.5%;
+  --card: 346 22% 10.0%;
+  --card-foreground: 348 24% 95.5%;
+  --primary: 348 86% 71%;
+  --primary-foreground: 346 42% 7%;
+  --secondary: 346 18% 15.0%;
+  --secondary-foreground: 348 20% 89%;
+  --muted: 346 18% 12.8%;
+  --muted-foreground: 346 13% 61%;
+  --accent: 346 38% 18.0%;
+  --accent-foreground: 348 90% 79%;
+  --border: 346 21% 19.0%;
+
+  --grad-from: #f4758e;
+  --grad-to: #f5b971;
+  --pomo-start: #fb7185;
+  --pomo-end: #f5b971;
+  --aura-a: rgba(244, 117, 142, 0.18);
+  --aura-b: rgba(245, 185, 113, 0.12);
+  --aura-c: rgba(224, 132, 198, 0.07);
+  --specular-glow: rgba(251, 113, 133, 0.14);
+}
+
+/* Apple / Telegram Circular Ripple View Transition for silky theme switching */
+::view-transition-old(root),
+::view-transition-new(root) {
+  animation: none;
+  mix-blend-mode: normal;
+}
+::view-transition-old(root) {
+  z-index: 1;
+}
+::view-transition-new(root) {
+  z-index: 9999;
+}
+
+@property --prism-angle {
+  syntax: "<angle>";
+  initial-value: 140deg;
+  inherits: false;
+}
+
+@keyframes prismFlow {
+  from {
+    --prism-angle: 0deg;
+  }
+  to {
+    --prism-angle: 360deg;
+  }
+}
+
+@keyframes sheenSweep {
+  0% {
+    transform: translateX(-160%) skewX(-22deg);
+    opacity: 0;
+  }
+  12% {
+    opacity: 0.42;
+  }
+  28% {
+    transform: translateX(260%) skewX(-22deg);
+    opacity: 0;
+  }
+  100% {
+    transform: translateX(260%) skewX(-22deg);
+    opacity: 0;
+  }
+}
+
+@keyframes auroraBreath {
+  0%, 100% {
+    opacity: 0.55;
+    transform: translate3d(0, 0, 0) scale(1);
+  }
+  50% {
+    opacity: 0.92;
+    transform: translate3d(1.6%, -1.4%, 0) scale(1.045);
+  }
+}
+
+/* ==================== Living Atmospheric Desktop Canvas ==================== */
+
+body {
+  background-color: hsl(var(--background));
+  background-image:
+    radial-gradient(940px 540px at 88% -8%, var(--aura-a), transparent 62%),
+    radial-gradient(700px 480px at 8% 16%, var(--aura-b), transparent 64%),
+    radial-gradient(560px 420px at 52% 98%, var(--aura-c), transparent 66%);
+  background-attachment: fixed;
+  color: hsl(var(--foreground));
+  font-family: -apple-system, BlinkMacSystemFont, "SF Pro Text", "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", sans-serif;
+  font-feature-settings: "cv02", "cv03", "cv04", "cv11";
+  -webkit-font-smoothing: antialiased;
+  -webkit-tap-highlight-color: transparent;
+  transition: background-color 280ms var(--ease-apple), color 220ms ease;
+}
+
+/* Subtle breathing prism aurora sheen layered behind particles */
+.learnos-aurora-veil {
+  pointer-events: none;
+  position: fixed;
+  inset: -12%;
+  z-index: 0;
+  background:
+    radial-gradient(46% 36% at 84% 12%, var(--aura-a), transparent 72%),
+    radial-gradient(42% 38% at 16% 24%, var(--aura-b), transparent 74%),
+    radial-gradient(38% 34% at 54% 88%, var(--aura-c), transparent 76%);
+  filter: blur(26px);
+  animation: auroraBreath 14s ease-in-out infinite;
+  will-change: transform, opacity;
+}
+
+html[data-fx="off"] .learnos-aurora-veil {
+  display: none;
+}
+
+/* ==================== Tactile Surfaces, Specular Glass & Liquid Motion ==================== */
+
+.apple-surface {
+  background-color: hsl(var(--card) / 0.88);
+  backdrop-filter: blur(22px) saturate(165%);
+  -webkit-backdrop-filter: blur(22px) saturate(165%);
+  border: 1px solid hsl(var(--border) / 0.72);
+  box-shadow:
+    inset 0 1px 0 rgba(255, 255, 255, 0.92),
+    0 1px 2px rgba(15, 23, 42, 0.03),
+    0 12px 30px -18px rgba(15, 23, 42, 0.13);
+  transition: border-color 220ms var(--ease-apple), box-shadow 260ms var(--ease-apple);
+}
+
+.dark .apple-surface {
+  background-color: hsl(var(--card) / 0.8);
+  border-color: hsl(var(--border) / 0.88);
+  box-shadow:
+    inset 0 1px 0 rgba(255, 255, 255, 0.08),
+    0 1px 2px rgba(0, 0, 0, 0.45),
+    0 16px 36px -18px rgba(0, 0, 0, 0.74);
+}
+
+/* Linear / Raycast cursor-tracking magnetic specular glass sheen */
+.apple-surface[data-specular-hover="1"],
+.learnos-bento-tile[data-specular-hover="1"] {
+  background-image: radial-gradient(
+    360px circle at var(--mx, -260px) var(--my, -260px),
+    var(--specular-glow),
+    transparent 62%
+  );
+  border-color: hsl(var(--primary) / 0.26);
+}
+
+.learnos-pomodoro-shell[data-specular-hover="1"] {
+  background:
+    radial-gradient(320px circle at var(--mx, -260px) var(--my, -260px), var(--specular-glow), transparent 60%),
+    radial-gradient(360px 240px at 14% 0%, var(--aura-a), transparent 72%),
+    radial-gradient(300px 220px at 90% 100%, var(--aura-b), transparent 72%),
+    hsl(var(--card) / 0.9);
+}
+
+html[data-fx="off"] .apple-surface[data-specular-hover="1"],
+html[data-fx="off"] .learnos-bento-tile[data-specular-hover="1"] {
+  background-image: none;
+}
+
+/* Liquid-spring sliding capsule indicator */
+.liquid-indicator-spring {
+  transition:
+    transform 400ms var(--ease-liquid),
+    width 340ms var(--ease-apple),
+    height 340ms var(--ease-apple),
+    opacity 180ms ease;
+  will-change: transform, width, height;
+}
+
+/* Tactile capsule button hover lift + elastic press physics */
+.learnos-capsule {
+  transition:
+    transform 240ms var(--ease-spring),
+    background-color 180ms ease,
+    border-color 180ms ease,
+    color 180ms ease,
+    box-shadow 220ms var(--ease-apple);
+}
+
+.learnos-capsule:hover {
+  transform: translateY(-1.5px);
+  box-shadow: 0 8px 20px -10px hsl(var(--primary) / 0.35);
+}
+
+.learnos-capsule:active {
+  transform: scale(0.955) translateY(0);
+}
+
+:where(.learnos-hero-pill) {
+  position: relative;
+}
+
+.learnos-hero-pill {
+  overflow: hidden;
+  background: linear-gradient(135deg, var(--grad-from) 0%, var(--grad-to) 100%);
+  box-shadow:
+    inset 0 1px 0 rgba(255, 255, 255, 0.34),
+    0 10px 24px -8px hsl(var(--primary) / 0.46);
+  transition:
+    transform 240ms var(--ease-spring),
+    box-shadow 220ms var(--ease-apple),
+    filter 180ms ease;
+}
+
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+
+.learnos-hero-pill:hover {
+  transform: translateY(-1.5px) scale(1.015);
+  box-shadow:
+    inset 0 1px 0 rgba(255, 255, 255, 0.42),
+    0 14px 28px -8px hsl(var(--primary) / 0.62);
+}
+
+.learnos-hero-pill:active {
+  transform: scale(0.96) translateY(0);
+}
+
+.learnos-hero-pill::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  width: 48%;
+  background: linear-gradient(
+    90deg,
+    transparent 0%,
+    rgba(255, 255, 255, 0.38) 50%,
+    transparent 100%
+  );
+  animation: sheenSweep 6.4s var(--ease-apple) infinite;
+  pointer-events: none;
+}
+
+html[data-fx="off"] .learnos-hero-pill::after {
+  display: none;
+}
+
+@keyframes barShimmer {
+  0% {
+    background-position: 0% 50%;
+  }
+  50% {
+    background-position: 100% 50%;
+  }
+  100% {
+    background-position: 0% 50%;
+  }
+}
+
+.learnos-bar-grad {
+  background: linear-gradient(90deg, var(--grad-from), var(--grad-to), var(--grad-from));
+  background-size: 200% 100%;
+  animation: barShimmer 4.5s ease-in-out infinite;
+}
+
+html[data-fx="off"] .learnos-bar-grad {
+  animation: none;
+}
+
+.learnos-bar-grad-v {
+  background: linear-gradient(0deg, var(--grad-from), var(--grad-to));
+}
+
+/* Signature Obsidian Prism glass shell with soft chromatic rim */
+.learnos-pomodoro-shell {
+  background:
+    radial-gradient(360px 240px at 14% 0%, var(--aura-a), transparent 72%),
+    radial-gradient(300px 220px at 90% 100%, var(--aura-b), transparent 72%),
+    hsl(var(--card) / 0.94);
+}
+
+.learnos-pomodoro-break {
+  background:
+    radial-gradient(340px 220px at 14% 0%, rgba(16, 185, 129, 0.14), transparent 72%),
+    radial-gradient(300px 220px at 90% 100%, rgba(56, 189, 248, 0.11), transparent 72%),
+    hsl(var(--card) / 0.94);
+}
+
+.learnos-prism-active {
+  position: relative;
+}
+
+.learnos-prism-active::before {
+  content: "";
+  position: absolute;
+  inset: -1px;
+  border-radius: inherit;
+  padding: 1.25px;
+  background: conic-gradient(
+    from var(--prism-angle),
+    var(--pomo-start),
+    var(--pomo-end) 95deg,
+    transparent 185deg,
+    var(--pomo-end) 275deg,
+    var(--pomo-start)
+  );
+  -webkit-mask:
+    linear-gradient(#fff 0 0) content-box,
+    linear-gradient(#fff 0 0);
+  -webkit-mask-composite: xor;
+  mask-composite: exclude;
+  opacity: 0.68;
+  animation: prismFlow 7.5s linear infinite;
+  pointer-events: none;
+}
+
+html[data-fx="off"] .learnos-prism-active::before {
+  animation: none;
+  opacity: 0.52;
+}
+
+.learnos-shimmer-card {
+  position: relative;
+}
+
+.learnos-shimmer-card::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  border-radius: inherit;
+  padding: 1px;
+  background: conic-gradient(
+    from var(--prism-angle),
+    transparent 0deg,
+    var(--grad-from) 46deg,
+    var(--grad-to) 96deg,
+    transparent 150deg,
+    transparent 360deg
+  );
+  -webkit-mask:
+    linear-gradient(#fff 0 0) content-box,
+    linear-gradient(#fff 0 0);
+  -webkit-mask-composite: xor;
+  mask-composite: exclude;
+  opacity: 0.42;
+  animation: prismFlow 10s linear infinite;
+  pointer-events: none;
+}
+
+html[data-fx="off"] .learnos-shimmer-card::after {
+  display: none;
+}
+
+.learnos-bento-tile {
+  background-color: hsl(var(--card) / 0.9);
+  border: 1px solid hsl(var(--border) / 0.78);
+  box-shadow:
+    inset 0 1px 0 rgba(255, 255, 255, 0.8),
+    0 3px 10px -5px rgba(15, 23, 42, 0.08);
+}
+
+.dark .learnos-bento-tile {
+  background-color: hsl(var(--card) / 0.88);
+  border-color: hsl(var(--border) / 0.9);
+  box-shadow:
+    inset 0 1px 0 rgba(255, 255, 255, 0.07),
+    0 5px 14px -6px rgba(0, 0, 0, 0.6);
+}
+
+/* Subtle macOS-style scrollbars */
+* {
+  scrollbar-width: thin;
+  scrollbar-color: hsl(var(--border)) transparent;
+}
+
+@layer base {
+  button,
+  a {
+    transition-property: color, background-color, border-color, opacity, transform, box-shadow;
+    transition-duration: 180ms;
+    transition-timing-function: var(--ease-apple);
+  }
+
+  button:not(:disabled):active,
+  a:active {
+    transform: scale(0.975);
+  }
+
+  button:focus-visible,
+  a:focus-visible,
+  input:focus-visible,
+  select:focus-visible,
+  textarea:focus-visible {
+    outline: 2px solid hsl(var(--primary) / 0.45);
+    outline-offset: 2px;
+  }
+}
+
+/* NOTE: Do NOT use 'forwards'/'both' with a non-none transform on page containers,
+   otherwise CSS creates a containing block that traps nested position:fixed modals! */
+@keyframes appleViewIn {
+  from {
+    opacity: 0;
+    transform: translateY(6px);
+  }
+  to {
+    opacity: 1;
+    transform: none;
+  }
+}
+
+@keyframes appleBackdropIn {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
+
+@keyframes appleModalIn {
+  from {
+    opacity: 0;
+    transform: translateY(14px) scale(0.96);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+  }
+}
+
+@keyframes appleSheetIn {
+  from {
+    opacity: 0.6;
+    transform: translateY(28px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes appleDrawerIn {
+  from {
+    opacity: 0.4;
+    transform: translateX(32px);
+  }
+  to {
+    opacity: 1;
+    transform: translateX(0);
+  }
+}
+
+@keyframes appleToastIn {
+  from {
+    opacity: 0;
+    transform: translateY(12px) scale(0.94);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+  }
+}
+
+@keyframes applePop {
+  0% {
+    transform: scale(0.84);
+  }
+  60% {
+    transform: scale(1.12);
+  }
+  100% {
+    transform: scale(1);
+  }
+}
+
+@keyframes focusAura {
+  0%, 100% {
+    opacity: 0.34;
+    transform: scale(0.97);
+  }
+  50% {
+    opacity: 0.64;
+    transform: scale(1.04);
+  }
+}
+
+@keyframes applePopoverIn {
+  from {
+    opacity: 0;
+    transform: translateY(6px) scale(0.94);
+    filter: blur(4px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+    filter: blur(0);
+  }
+}
+
+.apple-popover-enter {
+  animation: applePopoverIn 220ms var(--ease-spring) both;
+}
+
+.apple-stagger-1 {
+  animation: appleViewIn 260ms var(--ease-apple) 20ms backwards;
+}
+.apple-stagger-2 {
+  animation: appleViewIn 280ms var(--ease-apple) 55ms backwards;
+}
+.apple-stagger-3 {
+  animation: appleViewIn 300ms var(--ease-apple) 90ms backwards;
+}
+.apple-stagger-4 {
+  animation: appleViewIn 320ms var(--ease-apple) 125ms backwards;
+}
+
+.apple-view-enter {
+  animation: appleViewIn 240ms var(--ease-apple);
+}
+
+.apple-backdrop-enter {
+  animation: appleBackdropIn 180ms ease-out both;
+}
+
+.apple-modal-enter {
+  animation: appleSheetIn 260ms var(--ease-apple) both;
+}
+
+@media (min-width: 640px) {
+  .apple-modal-enter {
+    animation: appleModalIn 240ms var(--ease-apple) both;
+  }
+}
+
+.apple-drawer-enter {
+  animation: appleDrawerIn 260ms var(--ease-apple) both;
+}
+
+.apple-toast-enter {
+  animation: appleToastIn 260ms var(--ease-spring) both;
+}
+
+.apple-pop {
+  animation: applePop 260ms var(--ease-spring) both;
+}
+
+.focus-aura {
+  animation: focusAura 3.4s ease-in-out infinite;
+}
+
+.apple-card-press {
+  transition: transform 200ms var(--ease-apple), border-color 180ms ease, background-color 180ms ease, box-shadow 200ms ease;
+}
+
+.apple-card-press:hover {
+  transform: translateY(-1px);
+  box-shadow: 0 12px 26px -16px rgba(15, 23, 42, 0.2);
+}
+
+.dark .apple-card-press:hover {
+  box-shadow: 0 14px 30px -14px rgba(0, 0, 0, 0.72);
+}
+
+.apple-card-press:active {
+  transform: scale(0.985);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .apple-view-enter,
+  .apple-backdrop-enter,
+  .apple-modal-enter,
+  .apple-drawer-enter,
+  .apple-toast-enter,
+  .apple-pop,
+  .focus-aura,
+  .learnos-aurora-veil,
+  .learnos-hero-pill::after,
+  .learnos-prism-active::before,
+  .learnos-shimmer-card::after,
+  .learnos-bar-grad,
+  .apple-popover-enter,
+  .apple-stagger-1,
+  .apple-stagger-2,
+  .apple-stagger-3,
+  .apple-stagger-4 {
+    animation: none !important;
+  }
+  .liquid-indicator-spring {
+    transition: none !important;
+  }
+  button:active,
+  a:active,
+  .apple-card-press:hover,
+  .apple-card-press:active {
+    transform: none !important;
+  }
+}
+
+/* Keep the platform badge visible without putting it over task or mini-window controls. */
+@media (min-width: 768px) {
+  body:has(iframe[title="Powered by Netlify"], #nl-badge-frame) .learnos-pages {
+    height: calc(100dvh - 56px);
+    overflow-y: auto;
+  }
+}
+
+body:has(iframe[title="Powered by Netlify"], #nl-badge-frame) .learnos-mini-root {
+  padding-bottom: 56px;
+}
+
+html { color-scheme: light; }
+html.dark { color-scheme: dark; }
+:where(button, [role="button"], a) { touch-action: manipulation; }
+.plan-task:focus-within { background: hsl(var(--secondary) / .44); }
+.plan-task time { white-space: nowrap; }
+.plan-task [aria-label^="专注"] { padding: 9px; border-radius: 12px; }
+.plan-task [aria-label^="专注"] svg { width: 16px; height: 16px; }
+.desktop-plan :where(input, select) { min-width: 0; }
+.desktop-plan .plan-week button { font-variant-numeric: tabular-nums; }
+.profile-page :where(section, form, pre, select, input) { min-width: 0; }
+.profile-page pre { overflow-wrap: anywhere; }
+@media (min-width: 768px) and (max-width: 1099px) {
+  .desktop-plan .plan-week button { gap: 2px; }
+  .desktop-plan .plan-week button > span:last-child { display: none; }
+  .desktop-plan .plan-week button > span:first-child { font-size: 11px; }
+}
+@media (max-width: 767px) {
+  .mobile-bar > div:first-child { padding-left: max(.75rem, env(safe-area-inset-left)); padding-right: max(.375rem, env(safe-area-inset-right)); }
+  .mobile-bar > div > div:last-child > button,
+  .mobile-bar > div > div:last-child > div > button,
+  .mobile-bar > div > div:last-child > span > button {
+    min-width: 44px; min-height: 44px; display: inline-flex; justify-content: center; align-items: center;
+  }
+  .mobile-plan article { scroll-margin-block: 65px 100px; }
+  .mobile-plan article button:not([aria-pressed]), .mobile-sheet button, .mobile-timer button,
+  .mobile-plan [role="tab"], .mobile-plan a, .mobile-timer [role="tab"] { min-height: 44px; }
+  .mobile-plan article button:not([aria-pressed]), .mobile-sheet button { min-width: 44px; }
+  .mobile-plan article [role="button"] { min-height: 44px; }
+  .mobile-plan article [role="button"]:focus-visible { outline: 2px solid hsl(var(--primary)); border-radius: 8px; }
+  .mobile-plan article p { overflow-wrap: anywhere; }
+  .mobile-plan .liquid-track, .mobile-timer .liquid-track { padding: 3px; }
+  .mobile-timer .liquid-track button { padding-inline: 4px; font-size: 12px; white-space: nowrap; }
+  .mobile-timer .liquid-track button svg { flex-shrink: 0; }
+  input:not([type="checkbox"]):not([type="radio"]):not([type="range"]), select, textarea {
+    min-height: 44px;
+    min-width: 0;
+    font-size: 16px;
+  }
+  [role="dialog"][aria-modal="true"] { max-height: 93dvh; overflow-y: auto; overscroll-behavior: contain; }
+  .mobile-sheet { padding-bottom: max(1.5rem, env(safe-area-inset-bottom)); }
+  .profile-page :where(button, a) { min-height: 44px; }
+  .profile-page input[type="date"] { max-width: 100%; min-width: 0; }
+  .profile-page input[type="date"]::-webkit-date-and-time-value { text-align: left; }
+  .profile-page select { max-width: 100%; }
+  .profile-page pre { font-size: 12px; }
+}
+@media (max-width: 420px) {
+  .desktop-plan .plan-week button { flex-direction: column; gap: 2px; }
+  .desktop-plan .plan-task { padding-inline: 10px; gap: 8px; }
+  .mobile-bar + .learnos-pages main { padding-inline: 12px; }
+}
+@media (max-width: 350px) {
+  .mobile-plan h1 { font-size: 18px; }
+  .mobile-plan h1 + p { font-size: 11px; }
+  .mobile-plan .liquid-track button { font-size: 12px; }
+  .mobile-timer .liquid-track button { font-size: 11px; padding-inline: 2px; }
+  .mobile-timer .learnos-pomodoro-shell, .mobile-timer .learnos-pomodoro-break { padding-inline: 12px; }
+}
+@media (max-width: 767px) and (max-height: 745px) {
+  .mobile-timer [aria-label="番茄钟专注计时器"] { padding: 12px; }
+  .mobile-timer [aria-label="番茄钟专注计时器"] > * + * { margin-top: 9px; }
+  .mobile-timer .idle-clock { width: clamp(114px, 22dvh, 154px); height: clamp(114px, 22dvh, 154px); }
+  .mobile-timer .idle-clock .clock-readout { font-size: 30px; }
+  .mobile-timer .task-picker label { display: none; }
+  .mobile-timer .task-picker select { margin-top: 0; }
+  .mobile-timer .clock-heading p { display: none; }
+  .mobile-timer [data-running-session="true"] { display: flex; flex-direction: column; }
+  .mobile-timer [data-running-session="true"] .timer-actions { order: -1; }
+  .mobile-timer [data-running-session="true"] .clock-heading { order: -2; }
+  .mobile-timer [data-running-session="true"] .timer-dial { margin-top: 12px; }
+}
